@@ -1,0 +1,19 @@
+Sim_tf.py \
+  --inputEVNTFile="mc23_13p6TeV.801168.Py8EG_A14NNPDF23LO_jj_JZ3.merge.EVNT.e8514_e8528_tid38750618_00/EVNT.38750618._001728.pool.root.1" \
+  --outputHITSFile=HITS.local_test.pool.root \
+  --maxEvents=100 \
+  --skipEvents=0 \
+  --firstEvent=1 \
+  --jobNumber=1 \
+  --randomSeed=1 \
+  --runNumber=801168 \
+  --simulator=ATLFAST3MT_QS \
+  --AMITag=a934 \
+  --geometryVersion="default:ATLAS-R3S-2021-03-02-00" \
+  --conditionsTag "default:OFLCOND-MC23-SDR-RUN3-04" \
+  --preInclude "EVNTtoHITS:Campaigns.MC23eSimulationMultipleIoV" \
+  --preExec "EVNTtoHITS:flags.Sim.FastCalo.ParamsInputFilename=\"FastCaloSim/MC23/TFCSparam_dev_Hybrid_Ha_v5_all_baryons_0_500.root\"" \
+  --postInclude "default:PyJobTransforms.UseFrontier" \
+  --multithreaded=False \
+  --CA "all:True" \
+  --loglevel=VERBOSE

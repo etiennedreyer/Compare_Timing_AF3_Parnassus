@@ -1,0 +1,1118 @@
+JZ1:
+  simul:
+  - job: log.49513441._000002.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 19012
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz 39936 KB
+  - job: log.49513441._000022.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 25475
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513441._000034.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 25781
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7453 28-Core Processor 512 KB
+  - job: log.49513441._000046.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 24112
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513441._000065.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23690
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513441._000067.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23373
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513441._000085.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23445
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7443 24-Core Processor 512 KB
+  - job: log.49513441._000088.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20945
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513441._000096.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21285
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513441._000100.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20792
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 22791.0
+    'CPU utilization efficiency [%]:': 97.7
+  - job: average (Intel)
+    'Number of events processed:': 5000
+    n_jobs: 1
+    'CPU usage per event [ms]:': 19012.0
+    'CPU utilization efficiency [%]:': 98.0
+  - job: average (AMD)
+    'Number of events processed:': 45000
+    n_jobs: 9
+    'CPU usage per event [ms]:': 23210.88888888889
+    'CPU utilization efficiency [%]:': 97.66666666666667
+  recon:
+  - job: log.49513452._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 869
+    'CPU utilization efficiency [%]:': 89
+    'CPU Model:': AMD EPYC 9334 32-Core Processor 1024 KB
+  - job: log.49513452._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 807
+    'CPU utilization efficiency [%]:': 88
+    'CPU Model:': AMD EPYC 9334 32-Core Processor 1024 KB
+  - job: log.49513452._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 890
+    'CPU utilization efficiency [%]:': 66
+    'CPU Model:': AMD EPYC 9334 32-Core Processor 1024 KB
+  - job: log.49513452._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 812
+    'CPU utilization efficiency [%]:': 78
+    'CPU Model:': AMD EPYC 9334 32-Core Processor 1024 KB
+  - job: log.49513452._000013.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1002
+    'CPU utilization efficiency [%]:': 89
+    'CPU Model:': Intel(R) Xeon(R) Platinum 8480CL 107520 KB
+  - job: log.49513452._000015.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1277
+    'CPU utilization efficiency [%]:': 90
+    'CPU Model:': Intel(R) Xeon(R) Platinum 8480CL 107520 KB
+  - job: log.49513452._000018.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 836
+    'CPU utilization efficiency [%]:': 86
+    'CPU Model:': AMD EPYC 7443 24-Core Processor 512 KB
+  - job: log.49513452._000020.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 825
+    'CPU utilization efficiency [%]:': 88
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513452._000037.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 824
+    'CPU utilization efficiency [%]:': 90
+  - job: log.49513452._000062.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 829
+    'CPU utilization efficiency [%]:': 89
+    'CPU Model:': AMD EPYC 9654 96-Core Processor 1024 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 897.1
+    'CPU utilization efficiency [%]:': 85.3
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 2
+    'CPU usage per event [ms]:': 1139.5
+    'CPU utilization efficiency [%]:': 89.5
+  - job: average (AMD)
+    'Number of events processed:': 70000
+    n_jobs: 7
+    'CPU usage per event [ms]:': 838.2857142857143
+    'CPU utilization efficiency [%]:': 83.42857142857143
+JZ2:
+  simul:
+  - job: log.49513474._000022.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 31914
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz 25344 KB
+  - job: log.49513474._000023.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 35809
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz 20480 KB
+  - job: log.49513474._000025.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28679
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513474._000037.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 37746
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2640 v4 @ 2.40GHz 25600 KB
+  - job: log.49513474._000043.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 31700
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6240 CPU @ 2.60GHz 25344 KB
+  - job: log.49513474._000056.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 29898
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513474._000061.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 31193
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513474._000063.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21647
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9965 192-Core Processor 1024 KB
+  - job: log.49513474._000079.job.log.tgz.1
+    error: log.EVNTtoHITS not found
+  - job: log.49513474._000089.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23140
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7443 24-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 45000
+    n_jobs: 9
+    'CPU usage per event [ms]:': 30191.777777777777
+    'CPU utilization efficiency [%]:': 97.44444444444444
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 34292.25
+    'CPU utilization efficiency [%]:': 97.75
+  - job: average (AMD)
+    'Number of events processed:': 25000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 26911.4
+    'CPU utilization efficiency [%]:': 97.2
+  recon:
+  - job: log.49513485._000014.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 845
+    'CPU utilization efficiency [%]:': 91
+    'CPU Model:': Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz 39936 KB
+  - job: log.49513485._000025.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1175
+    'CPU utilization efficiency [%]:': 85
+    'CPU Model:': AMD EPYC 7542 32-Core Processor 512 KB
+  - job: log.49513485._000026.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1609
+    'CPU utilization efficiency [%]:': 90
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49513485._000029.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1429
+    'CPU utilization efficiency [%]:': 88
+    'CPU Model:': Intel(R) Xeon(R) Gold 6132 CPU @ 2.60GHz 19712 KB
+  - job: log.49513485._000030.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1576
+    'CPU utilization efficiency [%]:': 85
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49513485._000035.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1620
+    'CPU utilization efficiency [%]:': 90
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49513485._000041.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 882
+    'CPU utilization efficiency [%]:': 85
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513485._000048.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 975
+    'CPU utilization efficiency [%]:': 86
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513485._000050.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 961
+    'CPU utilization efficiency [%]:': 85
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: log.49513485._000055.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 986
+    'CPU utilization efficiency [%]:': 86
+    'CPU Model:': AMD EPYC 7742 64-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 1205.8
+    'CPU utilization efficiency [%]:': 87.1
+  - job: average (Intel)
+    'Number of events processed:': 50000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 1415.8
+    'CPU utilization efficiency [%]:': 88.8
+  - job: average (AMD)
+    'Number of events processed:': 50000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 995.8
+    'CPU utilization efficiency [%]:': 85.4
+JZ3:
+  simul:
+  - job: log.49513506._000008.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 42454
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2660 v4 @ 2.00GHz 35840 KB
+  - job: log.49513506._000012.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21685
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz 28160 KB
+  - job: log.49513506._000013.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21797
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': Intel(R) Xeon(R) 6767P 344064 KB
+  - job: log.49513506._000016.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 19915
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz 28160 KB
+  - job: log.49513506._000020.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23192
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9654 96-Core Processor 1024 KB
+  - job: log.49513506._000022.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21563
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz 28160 KB
+  - job: log.49513506._000026.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 22610
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9654 96-Core Processor 1024 KB
+  - job: log.49513506._000028.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21106
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) 6767P 344064 KB
+  - job: log.49513506._000055.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28100
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7413 24-Core Processor 512 KB
+  - job: log.49513506._000062.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 32078
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7282 16-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 25450.0
+    'CPU utilization efficiency [%]:': 97.6
+  - job: average (Intel)
+    'Number of events processed:': 30000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 24753.333333333332
+    'CPU utilization efficiency [%]:': 97.66666666666667
+  - job: average (AMD)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 26495.0
+    'CPU utilization efficiency [%]:': 97.5
+  recon:
+  - job: log.49513517._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1330
+    'CPU utilization efficiency [%]:': 78
+  - job: log.49513517._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1330
+    'CPU utilization efficiency [%]:': 92
+  - job: log.49513517._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1513
+    'CPU utilization efficiency [%]:': 84
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513517._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1701
+    'CPU utilization efficiency [%]:': 94
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513517._000026.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1560
+    'CPU utilization efficiency [%]:': 92
+    'CPU Model:': AMD EPYC 7542 32-Core Processor 512 KB
+  - job: log.49513517._000030.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 2430
+    'CPU utilization efficiency [%]:': 85
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz 30720 KB
+  - job: log.49513517._000031.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 2991
+    'CPU utilization efficiency [%]:': 92
+    'CPU Model:': AMD EPYC 7452 32-Core Processor 512 KB
+  - job: log.49513517._000035.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4447
+    'CPU utilization efficiency [%]:': 87
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz 30720 KB
+  - job: log.49513517._000037.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1600
+    'CPU utilization efficiency [%]:': 88
+    'CPU Model:': AMD EPYC 7542 32-Core Processor 512 KB
+  - job: log.49513517._000039.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1634
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 2053.6
+    'CPU utilization efficiency [%]:': 88.7
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 2
+    'CPU usage per event [ms]:': 3438.5
+    'CPU utilization efficiency [%]:': 86.0
+  - job: average (AMD)
+    'Number of events processed:': 60000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 1833.1666666666667
+    'CPU utilization efficiency [%]:': 90.83333333333333
+JZ4:
+  simul:
+  - job: log.49513538._000002.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 31388
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513538._000003.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 34041
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 35840 KB
+  - job: log.49513538._000005.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 27670
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 35840 KB
+  - job: log.49513538._000008.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 30890
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513538._000010.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 13889
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: log.49513538._000012.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 30552
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513538._000016.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28527
+    'CPU utilization efficiency [%]:': 94
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513538._000017.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 32491
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7551 32-Core Processor 512 KB
+  - job: log.49513538._000019.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28936
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513538._000020.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20306
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9455 48-Core Processor 1024 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 27869.0
+    'CPU utilization efficiency [%]:': 96.2
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 30997.25
+    'CPU utilization efficiency [%]:': 96.25
+  - job: average (AMD)
+    'Number of events processed:': 30000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 25783.5
+    'CPU utilization efficiency [%]:': 96.16666666666667
+  recon:
+  - job: log.49513548._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1908
+    'CPU utilization efficiency [%]:': 94
+  - job: log.49513548._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1850
+    'CPU utilization efficiency [%]:': 94
+  - job: log.49513548._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1915
+    'CPU utilization efficiency [%]:': 95
+  - job: log.49513548._000004.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1904
+    'CPU utilization efficiency [%]:': 95
+  - job: log.49513548._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1856
+    'CPU utilization efficiency [%]:': 93
+  - job: log.49513548._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1875
+    'CPU utilization efficiency [%]:': 96
+  - job: log.49513548._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1843
+    'CPU utilization efficiency [%]:': 97
+  - job: log.49513548._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1865
+    'CPU utilization efficiency [%]:': 95
+  - job: log.49513548._000009.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1866
+    'CPU utilization efficiency [%]:': 95
+  - job: log.49513548._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 1971
+    'CPU utilization efficiency [%]:': 95
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 1885.3
+    'CPU utilization efficiency [%]:': 94.9
+JZ5:
+  simul:
+  - job: log.49513572._000001.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 35810
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2640 v4 @ 2.40GHz 25600 KB
+  - job: log.49513572._000002.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 55299
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU           E5520  @ 2.27GHz 8192 KB
+  - job: log.49513572._000003.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28657
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513572._000005.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20894
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: log.49513572._000008.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 22556
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz 39936 KB
+  - job: log.49513572._000010.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 22419
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz 39936 KB
+  - job: log.49513572._000016.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 29271
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513572._000017.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 27524
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: log.49513572._000018.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 27976
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.49513572._000019.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 26873
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7402 24-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 29727.9
+    'CPU utilization efficiency [%]:': 98.1
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 34021.0
+    'CPU utilization efficiency [%]:': 98.5
+  - job: average (AMD)
+    'Number of events processed:': 30000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 26865.833333333332
+    'CPU utilization efficiency [%]:': 97.83333333333333
+  recon:
+  - job: log.49513583._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3994
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7352 24-Core Processor 512 KB
+  - job: log.49513583._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4417
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7352 24-Core Processor 512 KB
+  - job: log.49513583._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3271
+    'CPU utilization efficiency [%]:': 89
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513583._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3198
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513583._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4375
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7352 24-Core Processor 512 KB
+  - job: log.49513583._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3746
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': AMD EPYC 7551 32-Core Processor 512 KB
+  - job: log.49513583._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3130
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7301 16-Core Processor 512 KB
+  - job: log.49513583._000011.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5064
+    'CPU utilization efficiency [%]:': 51
+    'CPU Model:': AMD EPYC 7702P 64-Core Processor 512 KB
+  - job: log.49513583._000012.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5102
+    'CPU utilization efficiency [%]:': 50
+    'CPU Model:': AMD EPYC 7702P 64-Core Processor 512 KB
+  - job: log.49513583._000013.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6103
+    'CPU utilization efficiency [%]:': 86
+    'CPU Model:': AMD EPYC 7551 32-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 4240.0
+    'CPU utilization efficiency [%]:': 85.7
+  - job: average (AMD)
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 4240.0
+    'CPU utilization efficiency [%]:': 85.7
+JZ6:
+  simul:
+  - job: log.41381363._000646.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 37576
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6248 CPU @ 2.50GHz 28160 KB
+  - job: log.41381363._002120.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28190
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.41381363._002404.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 30977
+    'CPU utilization efficiency [%]:': 91
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: log.41381363._002566.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 40536
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz 25600 KB
+  - job: log.41381363._004247.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 37462
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2640 v4 @ 2.40GHz 25600 KB
+  - job: log.41381363._004570.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28441
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': AMD EPYC 7302 16-Core Processor 512 KB
+  - job: log.41381363._005931.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 66410
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz 16384 KB
+  - job: log.41381363._006102.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 25457
+    'CPU utilization efficiency [%]:': 99
+  - job: log.41381363._008309.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 35804
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2695 v4 @ 2.10GHz 46080 KB
+  - job: log.41381363._010472.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 30715
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7453 28-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 36156.8
+    'CPU utilization efficiency [%]:': 97.3
+  - job: average (Intel)
+    'Number of events processed:': 25000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 43557.6
+    'CPU utilization efficiency [%]:': 97.8
+  - job: average (AMD)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 29580.75
+    'CPU utilization efficiency [%]:': 96.25
+  recon:
+  - job: log.49514079._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5982
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz 20480 KB
+  - job: log.49514079._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4616
+    'CPU utilization efficiency [%]:': 94
+    'CPU Model:': AMD EPYC 7542 32-Core Processor 512 KB
+  - job: log.49514079._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6483
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49514079._000004.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5444
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz 30720 KB
+  - job: log.49514079._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6978
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz 30720 KB
+  - job: log.49514079._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6406
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49514079._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 8056
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7452 32-Core Processor 512 KB
+  - job: log.49514079._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6262
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2670 v3 @ 2.30GHz 30720 KB
+  - job: log.49514079._000009.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5993
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': Intel(R) Xeon(R) Gold 6230 CPU @ 2.10GHz 28160 KB
+  - job: log.49514079._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4834
+    'CPU utilization efficiency [%]:': 92
+    'CPU Model:': AMD EPYC 7542 32-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 6105.4
+    'CPU utilization efficiency [%]:': 96.5
+  - job: average (Intel)
+    'Number of events processed:': 70000
+    n_jobs: 7
+    'CPU usage per event [ms]:': 6221.142857142857
+    'CPU utilization efficiency [%]:': 97.42857142857143
+  - job: average (AMD)
+    'Number of events processed:': 30000
+    n_jobs: 3
+    'CPU usage per event [ms]:': 5835.333333333333
+    'CPU utilization efficiency [%]:': 94.33333333333333
+JZ7:
+  simul:
+  - job: log.49513606._000002.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 34403
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 5115 CPU @ 2.40GHz 14080 KB
+  - job: log.49513606._000003.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 27692
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: log.49513606._000006.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 19155
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7452 32-Core Processor 512 KB
+  - job: log.49513606._000007.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 37342
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2697 v4 @ 2.30GHz 46080 KB
+  - job: log.49513606._000009.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 18491
+    'CPU utilization efficiency [%]:': 88
+    'CPU Model:': Intel(R) Xeon(R) Platinum 8480+ 107520 KB
+  - job: log.49513606._000010.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 17896
+    'CPU utilization efficiency [%]:': 93
+    'CPU Model:': Intel(R) Xeon(R) Platinum 8480+ 107520 KB
+  - job: log.49513606._000011.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28992
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: log.49513606._000013.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 29085
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: log.49513606._000017.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 30261
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: log.49513606._000019.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28973
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7513 32-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 27229.0
+    'CPU utilization efficiency [%]:': 95.6
+  - job: average (Intel)
+    'Number of events processed:': 20000
+    n_jobs: 4
+    'CPU usage per event [ms]:': 27033.0
+    'CPU utilization efficiency [%]:': 93.75
+  - job: average (AMD)
+    'Number of events processed:': 30000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 27359.666666666668
+    'CPU utilization efficiency [%]:': 96.83333333333333
+  recon:
+  - job: log.49513616._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4043
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513616._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 3902
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513616._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4856
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513616._000004.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4608
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': INTEL(R) XEON(R) GOLD 6542Y 61440 KB
+  - job: log.49513616._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4352
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': INTEL(R) XEON(R) GOLD 6542Y 61440 KB
+  - job: log.49513616._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 4373
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': INTEL(R) XEON(R) GOLD 6542Y 61440 KB
+  - job: log.49513616._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5145
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) Gold 6354 CPU @ 3.00GHz 39936 KB
+  - job: log.49513616._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 7174
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 35840 KB
+  - job: log.49513616._000009.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 7062
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 35840 KB
+  - job: log.49513616._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 6999
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v4 @ 2.40GHz 35840 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 5251.4
+    'CPU utilization efficiency [%]:': 99.0
+  - job: average (Intel)
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 5251.4
+    'CPU utilization efficiency [%]:': 99.0
+JZ8:
+  simul:
+  - job: log.49513637._000004.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 23556
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7763 64-Core Processor 512 KB
+  - job: log.49513637._000016.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 38869
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2660 v4 @ 2.00GHz 16384 KB
+  - job: log.49513637._000021.job.log.tgz.1
+  - job: log.49513637._000022.job.log.tgz.1
+  - job: log.49513637._000026.job.log.tgz.1
+  - job: log.49513637._000027.job.log.tgz.1
+  - job: log.49513637._000028.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 11639
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: log.49513637._000029.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 11709
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: log.49513637._000032.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 12266
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: log.49513637._000033.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 11604
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9655 96-Core Processor 1024 KB
+  - job: average
+    'Number of events processed:': 30000
+    n_jobs: 6
+    'CPU usage per event [ms]:': 18273.833333333332
+    'CPU utilization efficiency [%]:': 98.16666666666667
+  - job: average (Intel)
+    'Number of events processed:': 5000
+    n_jobs: 1
+    'CPU usage per event [ms]:': 38869.0
+    'CPU utilization efficiency [%]:': 99.0
+  - job: average (AMD)
+    'Number of events processed:': 25000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 14154.8
+    'CPU utilization efficiency [%]:': 98.0
+  recon:
+  - job: log.49513647._000001.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5456
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000002.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5792
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000003.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5442
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000004.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5980
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9534 64-Core Processor 1024 KB
+  - job: log.49513647._000005.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5685
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5780
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5411
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5444
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000009.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5469
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: log.49513647._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 5634
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 9745 128-Core Processor 1024 KB
+  - job: average
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 5609.3
+    'CPU utilization efficiency [%]:': 97.1
+  - job: average (AMD)
+    'Number of events processed:': 100000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 5609.3
+    'CPU utilization efficiency [%]:': 97.1
+JZ9incl:
+  simul:
+  - job: log.49513669._000002.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 36083
+    'CPU utilization efficiency [%]:': 99
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2650 v4 @ 2.20GHz 16384 KB
+  - job: log.49513669._000011.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 35628
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7702 64-Core Processor 512 KB
+  - job: log.49513669._000012.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 28367
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': AMD EPYC 7301 16-Core Processor 512 KB
+  - job: log.49513669._000013.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20783
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513669._000014.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20619
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7543 32-Core Processor 512 KB
+  - job: log.49513669._000015.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 22851
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 7551 32-Core Processor 512 KB
+  - job: log.49513669._000016.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 27942
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': Intel(R) Xeon(R) Gold 6240R CPU @ 2.40GHz 36608 KB
+  - job: log.49513669._000017.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 21316
+    'CPU utilization efficiency [%]:': 97
+    'CPU Model:': AMD EPYC 7413 24-Core Processor 512 KB
+  - job: log.49513669._000018.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 20689
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': AMD EPYC 7443 24-Core Processor 512 KB
+  - job: log.49513669._000019.job.log.tgz.1
+    'Number of events processed:': 5000
+    'CPU usage per event [ms]:': 16249
+    'CPU utilization efficiency [%]:': 98
+    'CPU Model:': AMD EPYC 9354 32-Core Processor 1024 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 10
+    'CPU usage per event [ms]:': 25052.7
+    'CPU utilization efficiency [%]:': 97.4
+  - job: average (Intel)
+    'Number of events processed:': 10000
+    n_jobs: 2
+    'CPU usage per event [ms]:': 32012.5
+    'CPU utilization efficiency [%]:': 98.5
+  - job: average (AMD)
+    'Number of events processed:': 40000
+    n_jobs: 8
+    'CPU usage per event [ms]:': 23312.75
+    'CPU utilization efficiency [%]:': 97.125
+  recon:
+  - job: log.49513679._000002.job.log.tgz.1
+    error: log.RAWtoALL not found
+  - job: log.49513679._000005.job.log.tgz.1
+    error: log.RAWtoALL not found
+  - job: log.49513679._000006.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 12389
+    'CPU utilization efficiency [%]:': 95
+    'CPU Model:': AMD EPYC 7282 16-Core Processor 512 KB
+  - job: log.49513679._000007.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 11016
+    'CPU utilization efficiency [%]:': 92
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz 30720 KB
+  - job: log.49513679._000008.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 11080
+    'CPU utilization efficiency [%]:': 94
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz 30720 KB
+  - job: log.49513679._000009.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 10953
+    'CPU utilization efficiency [%]:': 93
+    'CPU Model:': Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz 30720 KB
+  - job: log.49513679._000010.job.log.tgz.1
+    'Number of events processed:': 10000
+    'CPU usage per event [ms]:': 10920
+    'CPU utilization efficiency [%]:': 96
+    'CPU Model:': AMD EPYC 7282 16-Core Processor 512 KB
+  - job: average
+    'Number of events processed:': 50000
+    n_jobs: 5
+    'CPU usage per event [ms]:': 11271.6
+    'CPU utilization efficiency [%]:': 94.0
+  - job: average (Intel)
+    'Number of events processed:': 30000
+    n_jobs: 3
+    'CPU usage per event [ms]:': 11016.333333333334
+    'CPU utilization efficiency [%]:': 93.0
+  - job: average (AMD)
+    'Number of events processed:': 20000
+    n_jobs: 2
+    'CPU usage per event [ms]:': 11654.5
+    'CPU utilization efficiency [%]:': 95.5

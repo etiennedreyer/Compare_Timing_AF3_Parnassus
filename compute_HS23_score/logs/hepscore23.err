@@ -1,0 +1,5 @@
+./run_HEPscore.sh: line 264: bc: command not found
+  Running command git clone --filter=blob:none --quiet https://gitlab.cern.ch/hep-benchmarks/hep-score.git /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-req-build-ar7qxj1e
+  Running command git checkout -q eca47b60df1a5735236b8807031ea7bd4a0cff96
+  Running command git clone --filter=blob:none --quiet https://gitlab.cern.ch/hep-benchmarks/hep-benchmark-suite.git /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-req-build-m3o2ufkq
+  Running command git checkout -q 605950f8eaa75ecf2f0f3f25ab6271b18e688a5c

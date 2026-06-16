@@ -1,0 +1,470 @@
+[run_HEPscore_pbs] CPU model   : Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz
+[run_HEPscore_pbs] CPU info log: /storage/agrp/dreyet/f_delphes/TimeAF3/compute_HS23_score/logs/cpu_model_4491960.pbs.txt
+[run_HEPscore_pbs] SITE tag    : wn027_Intel_R_Xeon_R_Gold_5320_CPU_2.20GHz
+[run_HEPscore_pbs] Cores       : 26
+[run_HEPscore_pbs] Executor    : singularity
+[run_HEPscore_pbs] Workdir     : /storage/agrp/dreyet/f_delphes/TimeAF3/compute_HS23_score/workdir
+[run_HEPscore_pbs] Run workdir : /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir
+[run_HEPscore_pbs] Scratch     : /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs
+[run_HEPscore_pbs] Cache dir   : /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_cache
+[run_HEPscore_pbs] Tmp dir     : /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp
+[run_HEPscore_pbs] HS version  : v2.0
+[run_HEPscore_pbs] Suite ver   : latest
+[run_HEPscore_pbs] Command: bash ./run_HEPscore.sh --site wn027_Intel_R_Xeon_R_Gold_5320_CPU_2.20GHz --executor singularity --workdir /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir --hepscore-version v2.0 --suite-version latest --ncores 26 --plugins f,l,m,s,p
+Setting site to wn027_Intel_R_Xeon_R_Gold_5320_CPU_2.20GHz
+Setting the container executor to singularity
+Setting the working directory to /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir
+Using HEPSCORE version v2.0
+Using suite version latest instead of latest
+Using 26 cores instead of all
+Requesting to enable the following plugin keys f,l,m,s,p
+Running script: ./run_HEPscore.sh - version: 3.0
+[create_plugin_configuration] Requested to enable the following plugin keys f,l,m,s,p
+[create_plugin_configuration] collect_cpu_frequency: true
+[create_plugin_configuration] collect_load: true
+[create_plugin_configuration] collect_memory_usage: true
+[create_plugin_configuration] collect_swap_usage: true
+[create_plugin_configuration] collect_power_consumption: true
+[create_plugin_configuration] collect_gpu_power_consumption: false
+[create_plugin_configuration] collect_gpu_usage: false
+Latest suite release selected: 3.1
+Requirement already satisfied: pip in ./env_bmk/lib/python3.10/site-packages (23.0.1)
+Collecting pip
+  Using cached pip-26.1.1-py3-none-any.whl (1.8 MB)
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 23.0.1
+    Uninstalling pip-23.0.1:
+      Successfully uninstalled pip-23.0.1
+Successfully installed pip-26.1.1
+Collecting git+https://gitlab.cern.ch/hep-benchmarks/hep-score.git@v2.0
+  Cloning https://gitlab.cern.ch/hep-benchmarks/hep-score.git (to revision v2.0) to /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-req-build-ar7qxj1e
+  Resolved https://gitlab.cern.ch/hep-benchmarks/hep-score.git to commit eca47b60df1a5735236b8807031ea7bd4a0cff96
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting setuptools<45 (from hep-score==2.0.0)
+  Using cached setuptools-44.1.1-py2.py3-none-any.whl.metadata (3.7 kB)
+Collecting pbr>=5.0.0 (from hep-score==2.0.0)
+  Using cached pbr-7.0.3-py2.py3-none-any.whl.metadata (3.8 kB)
+Collecting pyyaml>=5.1 (from hep-score==2.0.0)
+  Using cached pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Using cached setuptools-44.1.1-py2.py3-none-any.whl (583 kB)
+Using cached pbr-7.0.3-py2.py3-none-any.whl (131 kB)
+Using cached pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (770 kB)
+Building wheels for collected packages: hep-score
+  Building wheel for hep-score (pyproject.toml): started
+  Building wheel for hep-score (pyproject.toml): finished with status 'done'
+  Created wheel for hep-score: filename=hep_score-2.0.0-py3-none-any.whl size=47777 sha256=7c72b96135d9b2adccae53723e71818fb0e2596868fa63c768302e73efed3630
+  Stored in directory: /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-ephem-wheel-cache-c2r6cacq/wheels/8e/32/6e/33adeb54af1175ac55cf9bd9c0d72035592b2340cc6f756548
+Successfully built hep-score
+Installing collected packages: setuptools, pyyaml, pbr, hep-score
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 65.5.0
+    Uninstalling setuptools-65.5.0:
+      Successfully uninstalled setuptools-65.5.0
+
+Successfully installed hep-score-2.0.0 pbr-7.0.3 pyyaml-6.0.3 setuptools-44.1.1
+Collecting git+https://gitlab.cern.ch/hep-benchmarks/hep-benchmark-suite.git@3.1
+  Cloning https://gitlab.cern.ch/hep-benchmarks/hep-benchmark-suite.git (to revision 3.1) to /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-req-build-m3o2ufkq
+  Resolved https://gitlab.cern.ch/hep-benchmarks/hep-benchmark-suite.git to commit 605950f8eaa75ecf2f0f3f25ab6271b18e688a5c
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting beautifulsoup4 (from hep-benchmark-suite==3.1)
+  Using cached beautifulsoup4-4.14.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting importlib-metadata (from hep-benchmark-suite==3.1)
+  Using cached importlib_metadata-9.0.0-py3-none-any.whl.metadata (4.5 kB)
+Collecting pem (from hep-benchmark-suite==3.1)
+  Using cached pem-23.1.0-py3-none-any.whl.metadata (5.1 kB)
+Requirement already satisfied: pip>=21.3.1 in ./env_bmk/lib/python3.10/site-packages (from hep-benchmark-suite==3.1) (26.1.1)
+Collecting pyOpenSSL>=21.0.0 (from hep-benchmark-suite==3.1)
+  Using cached pyopenssl-26.2.0-py3-none-any.whl.metadata (19 kB)
+Requirement already satisfied: pyyaml>=5.1 in ./env_bmk/lib/python3.10/site-packages (from hep-benchmark-suite==3.1) (6.0.3)
+Collecting requests (from hep-benchmark-suite==3.1)
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting stomp.py<=7.0.0 (from hep-benchmark-suite==3.1)
+  Using cached stomp.py-7.0.0-py3-none-any.whl.metadata (5.2 kB)
+Collecting numpy (from hep-benchmark-suite==3.1)
+  Using cached numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting distro (from hep-benchmark-suite==3.1)
+  Using cached distro-1.9.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting opensearch-py (from hep-benchmark-suite==3.1)
+  Using cached opensearch_py-3.2.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting packaging (from hep-benchmark-suite==3.1)
+  Using cached packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting importlib_resources (from hep-benchmark-suite==3.1)
+  Using cached importlib_resources-7.1.0-py3-none-any.whl.metadata (4.0 kB)
+Collecting docopt<0.7.0,>=0.6.2 (from stomp.py<=7.0.0->hep-benchmark-suite==3.1)
+  Using cached docopt-0.6.2-py2.py3-none-any.whl
+Collecting cryptography<49,>=46.0.0 (from pyOpenSSL>=21.0.0->hep-benchmark-suite==3.1)
+  Using cached cryptography-48.0.0-cp39-abi3-manylinux_2_34_x86_64.whl.metadata (4.3 kB)
+Collecting typing-extensions>=4.9 (from pyOpenSSL>=21.0.0->hep-benchmark-suite==3.1)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting cffi>=2.0.0 (from cryptography<49,>=46.0.0->pyOpenSSL>=21.0.0->hep-benchmark-suite==3.1)
+  Using cached cffi-2.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography<49,>=46.0.0->pyOpenSSL>=21.0.0->hep-benchmark-suite==3.1)
+  Using cached pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4->hep-benchmark-suite==3.1)
+  Using cached soupsieve-2.8.4-py3-none-any.whl.metadata (4.6 kB)
+Collecting zipp>=3.20 (from importlib-metadata->hep-benchmark-suite==3.1)
+  Using cached zipp-4.1.0-py3-none-any.whl.metadata (3.6 kB)
+Collecting urllib3!=2.2.0,!=2.2.1,<3,>=1.26.19 (from opensearch-py->hep-benchmark-suite==3.1)
+  Using cached urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting python-dateutil (from opensearch-py->hep-benchmark-suite==3.1)
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting certifi>=2024.07.04 (from opensearch-py->hep-benchmark-suite==3.1)
+  Using cached certifi-2026.5.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting Events (from opensearch-py->hep-benchmark-suite==3.1)
+  Using cached Events-0.5-py3-none-any.whl.metadata (3.9 kB)
+Collecting opensearch-protobufs==1.2.0 (from opensearch-py->hep-benchmark-suite==3.1)
+  Using cached opensearch_protobufs-1.2.0-py3-none-any.whl.metadata (677 bytes)
+Collecting protobuf>=3.25.8 (from opensearch-protobufs==1.2.0->opensearch-py->hep-benchmark-suite==3.1)
+  Using cached protobuf-7.35.0-cp310-abi3-manylinux2014_x86_64.whl.metadata (595 bytes)
+Collecting grpcio>=1.70.0 (from opensearch-protobufs==1.2.0->opensearch-py->hep-benchmark-suite==3.1)
+  Using cached grpcio-1.80.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (3.8 kB)
+Collecting charset_normalizer<4,>=2 (from requests->hep-benchmark-suite==3.1)
+  Using cached charset_normalizer-3.4.7-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting idna<4,>=2.5 (from requests->hep-benchmark-suite==3.1)
+  Using cached idna-3.16-py3-none-any.whl.metadata (6.4 kB)
+Collecting six>=1.5 (from python-dateutil->opensearch-py->hep-benchmark-suite==3.1)
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Using cached stomp.py-7.0.0-py3-none-any.whl (37 kB)
+Using cached pyopenssl-26.2.0-py3-none-any.whl (55 kB)
+Using cached cryptography-48.0.0-cp39-abi3-manylinux_2_34_x86_64.whl (4.7 MB)
+Using cached cffi-2.0.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (216 kB)
+Using cached typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+Using cached beautifulsoup4-4.14.3-py3-none-any.whl (107 kB)
+Using cached soupsieve-2.8.4-py3-none-any.whl (37 kB)
+Using cached distro-1.9.0-py3-none-any.whl (20 kB)
+Using cached importlib_metadata-9.0.0-py3-none-any.whl (27 kB)
+Using cached zipp-4.1.0-py3-none-any.whl (10 kB)
+Using cached importlib_resources-7.1.0-py3-none-any.whl (37 kB)
+Using cached numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+Using cached opensearch_py-3.2.0-py3-none-any.whl (387 kB)
+Using cached opensearch_protobufs-1.2.0-py3-none-any.whl (54 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached charset_normalizer-3.4.7-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (216 kB)
+Using cached idna-3.16-py3-none-any.whl (74 kB)
+Using cached urllib3-2.7.0-py3-none-any.whl (131 kB)
+Using cached certifi-2026.5.20-py3-none-any.whl (134 kB)
+Using cached grpcio-1.80.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.8 MB)
+Using cached protobuf-7.35.0-cp310-abi3-manylinux2014_x86_64.whl (327 kB)
+Using cached Events-0.5-py3-none-any.whl (6.8 kB)
+Using cached packaging-26.2-py3-none-any.whl (100 kB)
+Using cached pem-23.1.0-py3-none-any.whl (9.2 kB)
+Using cached pycparser-3.0-py3-none-any.whl (48 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Building wheels for collected packages: hep-benchmark-suite
+  Building wheel for hep-benchmark-suite (pyproject.toml): started
+  Building wheel for hep-benchmark-suite (pyproject.toml): finished with status 'done'
+  Created wheel for hep-benchmark-suite: filename=hep_benchmark_suite-3.1-py3-none-any.whl size=79770 sha256=71918f7edf7dade7ef768717e119e886280a100bded0a78b657cec0d327f1d81
+  Stored in directory: /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/apptainer_tmp/pip-ephem-wheel-cache-svfh3y0o/wheels/2e/5c/dd/3f627de6ad85696a58e25a0e5568ff0b47725e57dc89ec264b
+Successfully built hep-benchmark-suite
+Installing collected packages: Events, docopt, zipp, urllib3, typing-extensions, stomp.py, soupsieve, six, pycparser, protobuf, pem, packaging, numpy, importlib_resources, idna, distro, charset_normalizer, certifi, requests, python-dateutil, importlib-metadata, grpcio, cffi, beautifulsoup4, opensearch-protobufs, cryptography, pyOpenSSL, opensearch-py, hep-benchmark-suite
+
+Successfully installed Events-0.5 beautifulsoup4-4.14.3 certifi-2026.5.20 cffi-2.0.0 charset_normalizer-3.4.7 cryptography-48.0.0 distro-1.9.0 docopt-0.6.2 grpcio-1.80.0 hep-benchmark-suite-3.1 idna-3.16 importlib-metadata-9.0.0 importlib_resources-7.1.0 numpy-2.2.6 opensearch-protobufs-1.2.0 opensearch-py-3.2.0 packaging-26.2 pem-23.1.0 protobuf-7.35.0 pyOpenSSL-26.2.0 pycparser-3.0 python-dateutil-2.9.0.post0 requests-2.34.2 six-1.17.0 soupsieve-2.8.4 stomp.py-7.0.0 typing-extensions-4.15.0 urllib3-2.7.0 zipp-4.1.0
+# The following configuration was loaded: /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/bmkrun_config.yml
+# The configuration was overridden by the following CLI args: {'mode': 'singularity', 'ncores': 26}
+2026-05-25 17:20:33, hepbenchmarksuite.hepbenchmarksuite:__init__ [INFO] Initializing HEP Benchmark Suite 3.1
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:__init__ [INFO] Hardware requirements configuration found
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:__init__ [INFO] Software requirements configuration found
+2026-05-25 17:20:33, hepbenchmarksuite.hepbenchmarksuite:start [INFO] Starting HEP Benchmark Suite
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:__init__ [INFO] you should run this program as super-user for a complete output.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_sw [INFO] Collecting SW information.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_hw [INFO] Collecting HW information.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_cpu [INFO] Collecting CPU information.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_gpu [INFO] Collecting GPU information.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_bios [INFO] Collecting BIOS information.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_system [INFO] Collecting system information.
+2026-05-25 17:20:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'fru'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:20:33, hepbenchmarksuite.utils:exec_cmd [WARNING] Could not open device at /dev/ipmi0 or /dev/ipmi/0 or /dev/ipmidev/0: No such file or directory
+
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_memory [INFO] Collecting system memory.
+2026-05-25 17:20:33, hepbenchmarksuite.plugins.extractor:collect_storage [INFO] Collecting system storage.
+2026-05-25 17:20:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['xargs', '-I', '{}', 'parted', '/dev/{}', 'print', 'unit', 's'] | Piped command's return code: 123 | Output: -
+2026-05-25 17:20:33, hepbenchmarksuite.utils:exec_cmd [WARNING] WARNING: You are not superuser.  Watch out for permissions.
+Error: Error opening /dev/sda: Permission denied
+
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check [INFO] Running pre-flight checks
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_run_mode [INFO]  - Checking if selected run mode exists...
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_run_mode [INFO]    - singularity executable found: /usr/wipp/conda/24.5.0u/envs/apptainer/bin/singularity.
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_run_mode [INFO]    - singularity version: 1.3.2.
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_working_directories [INFO]  - Checking provided work dirs exist...
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:validate_spec_config [INFO]  - Checking for a valid configuration...
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_disk_space [INFO]  - Checking if rundir has enough space...
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_disk_space [INFO]  - Getting cpu core count from configuration
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_disk_space [INFO]  - core count: 26
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_disk_space [INFO] Calculated disk space: 1936.31 GB, GB per core: 74.47346153846154
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_mem_per_core [INFO]  - Checking if system has enough memory
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_mem_per_core [INFO]  - Getting cpu core count from configuration
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_mem_per_core [INFO]  - Getting installed system memory from OS
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_mem_per_core [INFO] Reported system memory: 251.05905151367188 GB, GB per core: 9.656117365910458
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_selinux_disabled [INFO]  - Checking for SELinux...
+2026-05-25 17:20:33, hepbenchmarksuite.preflight:check_selinux_disabled [INFO] SELinux check is explicitly disabled in configuration.
+2026-05-25 17:20:33, hepbenchmarksuite.hepbenchmarksuite:start [INFO] Pre-flight checks passed successfully.
+2026-05-25 17:20:33, hepbenchmarksuite.hepbenchmarksuite:_run_plugins_synchronously [INFO] Collecting plugins for stage 'pre'
+2026-05-25 17:20:33, hepbenchmarksuite.hepbenchmarksuite:_run_plugins_synchronously [INFO] Idling system for 2.0 minutes.
+2026-05-25 17:20:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:21:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:22:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:22:33, hepbenchmarksuite.hepbenchmarksuite:run [INFO] Benchmarks left to run: ['hepscore']
+2026-05-25 17:22:33, hepbenchmarksuite.hepbenchmarksuite:run [INFO] Running benchmark: hepscore
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:prep_hepscore [INFO] Checking if hep-score is installed.
+2026-05-25 17:22:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:prep_hepscore [INFO] Found existing installation of hep-score in the system: v2.0.0
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:prep_hepscore [INFO] Installation matches requested version in the config file: v2.0
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:run_hepscore [INFO] Attempting to import hepscore
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:run_hepscore [INFO] Successfully imported hepscore
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:run_hepscore [INFO] Using builtin://hepscore-ncores config provided by hepscore.
+2026-05-25 17:22:33, hepbenchmarksuite.benchmarks:run_hepscore [INFO] Starting hepscore
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] HEPScore23_ncores Benchmark
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Config Hash:         27e97ebb109edb3ba2eddcf0f6451b86ac5f905ae21677dfe42993144f084a13
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] HEPscore version:    2.0.0
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] System:              Linux wn027 5.14.0-611.54.6.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Fri May 15 04:23:18 EDT 2026 x86_64
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Container Execution: singularity
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Implementation:      apptainer
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Registry:            oras://gitlab-registry.cern.ch/hep-benchmarks/hep-workloads-sif
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Output:              /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results/run_2026-05-25_1420/HEPSCORE
+2026-05-25 17:22:33, hepscore.hepscore:run [INFO] Date:                Mon May 25 17:22:33 2026
+
+2026-05-25 17:22:33, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of atlas-gen_sherpa-ma-bmk [v2.1_x86_64]
+2026-05-25 17:22:33, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 17:23:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:24:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:25:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:26:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:27:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:28:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:29:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:30:18, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 17:30:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:31:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:32:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:33:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:34:14, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 17:34:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:35:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:36:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:37:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:38:11, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 17:38:11, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of atlas-reco_mt-ma-bmk [v2.3_x86_64]
+2026-05-25 17:38:11, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 17:38:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:39:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:40:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:41:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:42:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:43:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:44:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:45:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:46:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:47:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:48:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:49:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:50:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:51:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:52:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:53:17, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 17:53:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:54:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:55:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:56:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:57:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:58:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 17:59:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:00:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:01:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:02:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:03:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:04:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:04:56, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 18:05:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:06:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:07:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:08:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:09:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:10:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:11:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:12:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:13:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:14:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:15:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:16:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:16:36, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 18:16:36, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of cms-gen-sim-run3-ma-bmk [v1.1_x86_64]
+2026-05-25 18:16:36, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 18:17:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:18:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:19:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:20:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:21:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:22:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:23:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:23:38, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 18:24:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:25:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:26:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:27:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:28:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:29:21, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 18:29:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:30:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:31:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:32:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:33:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:34:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:35:04, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 18:35:04, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of cms-reco-run3-ma-bmk [v1.2_x86_64]
+2026-05-25 18:35:04, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 18:35:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:36:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:37:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:38:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:39:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:40:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:41:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:42:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:43:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:44:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:44:44, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 18:45:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:46:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:47:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:48:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:49:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:50:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:51:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:52:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:53:23, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 18:53:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:54:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:55:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:56:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:57:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:58:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 18:59:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:00:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:01:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:01:58, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 19:01:58, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of lhcb-sim-run3-ma-bmk [v1.1_x86_64]
+2026-05-25 19:01:58, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 19:02:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:03:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:04:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:05:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:06:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:07:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:08:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:09:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:10:25, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 19:10:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:11:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:12:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:13:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:14:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:15:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:16:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:17:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:18:19, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 19:18:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:19:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:20:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:21:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:22:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:23:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:24:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:25:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:26:11, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 19:26:11, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of belle2-gen-sim-reco-ma-bmk [v2.2_x86_64]
+2026-05-25 19:26:11, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 19:26:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:27:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:28:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:29:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:30:08, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 19:30:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:31:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:32:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:33:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:33:39, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 19:34:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:35:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:36:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:37:10, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 19:37:10, hepscore.hepscore:_run_benchmark [INFO] Executing 3 runs of alice-digi-reco-core-run3-ma-bmk [v2.2_x86_64]
+2026-05-25 19:37:10, hepscore.hepscore:_run_benchmark [INFO] Starting run0
+2026-05-25 19:37:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:38:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:39:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:40:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:41:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:42:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:43:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:44:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:45:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:46:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:47:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:48:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:49:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:50:19, hepscore.hepscore:_run_benchmark [INFO] Starting run1
+2026-05-25 19:50:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:51:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:52:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:53:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:54:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:55:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:56:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:57:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:58:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 19:59:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:00:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:01:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:01:49, hepscore.hepscore:_run_benchmark [INFO] Starting run2
+2026-05-25 20:02:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:03:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:04:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:05:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:06:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:07:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:08:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:09:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:10:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:11:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:12:33, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:13:06, hepscore.hepscore:_run_benchmark [INFO] 
+2026-05-25 20:13:06, hepscore.hepscore:gen_score [INFO] Final result: 585.2496
+2026-05-25 20:13:06, hepbenchmarksuite.hepbenchmarksuite:run [INFO] Completed hepscore with return code 0
+2026-05-25 20:13:06, hepbenchmarksuite.hepbenchmarksuite:_run_plugins_synchronously [INFO] Collecting plugins for stage 'post'
+2026-05-25 20:13:06, hepbenchmarksuite.hepbenchmarksuite:_run_plugins_synchronously [INFO] Idling system for 2.0 minutes.
+2026-05-25 20:13:06, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:14:06, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:15:06, hepbenchmarksuite.utils:run_piped_commands [WARNING] Error executing command: ['ipmitool', 'dcmi', 'power', 'reading'] | Piped command's return code: 1 | Output: -
+2026-05-25 20:15:06, hepbenchmarksuite.hepbenchmarksuite:_compile_benchmark_results [INFO] Reading result file: /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results/run_2026-05-25_1420/HEPSCORE/hepscore_result.json
+2026-05-25 20:15:06, hepbenchmarksuite.hepbenchmarksuite:_save_complete_report [INFO] Saving final report: /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results/run_2026-05-25_1420/bmkrun_report.json
+2026-05-25 20:15:06, hepbenchmarksuite.hepbenchmarksuite:_check_for_workload_errors [INFO] Successfully completed all requested benchmarks
+
+
+=========================================================
+BENCHMARK RESULTS FOR wn027
+=========================================================
+Suite start: 2026-05-25T14:20:33Z
+Suite end:   2026-05-25T17:13:06Z
+Machine CPU Model: Intel(R) Xeon(R) Gold 5320 CPU @ 2.20GHz
+HEPSCORE Benchmark = 585.25 over benchmarks dict_keys(['atlas-gen_sherpa-ma-bmk', 'atlas-reco_mt-ma-bmk', 'cms-gen-sim-run3-ma-bmk', 'cms-reco-run3-ma-bmk', 'lhcb-sim-run3-ma-bmk', 'belle2-gen-sim-reco-ma-bmk', 'alice-digi-reco-core-run3-ma-bmk'])
+
+[96mFull results can be found in /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results/run_2026-05-25_1420/bmkrun_report.json [0m
+[96mFull run log can can be found in /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results/run_2026-05-25_1420/hep-benchmark-suite.log [0m
+[0;32m
+The results were not sent to AMQ. In order to send them, you can run (--dryrun option available):
+/var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/env_bmk/bin/bmksend -c /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/bmkrun_config.yml /var/tmp/pbs.4491960.pbs/hepscore_4491960.pbs/workdir/suite_results [0m
+[1;33mThe memory usage has increased by more than 1 GiB since the start of the script. Please check there are no zombie processes in the machine before running the script again.[0m
